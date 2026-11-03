@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --burgundy: #5B1D2E;
+    --burgundy-hover: #481624;
+    --burgundy-light: #7A283E;
+    /* Richer, distinctly darker warm cream canvas & surfaces */
+    --cream: #EDE4D4;
+    --cream-subtle: #E5DBCA;
+    --cream-card: #DECFA;
+    --espresso: #241A1A;
+    --espresso-muted: #5E5252;
+    --border-subtle: #D4C6B2;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #EDE4D4;
+    color: #241A1A;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, .font-serif-luxury {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Cursive font for "Amimo" */
+.font-cursive {
+  font-family: 'Alex Brush', cursive;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Richer darker warm cream utilities */
+.bg-cream-dark {
+  background-color: #EDE4D4;
+}
+
+.bg-cream-card {
+  background-color: #E5DBCA;
+}
+
+.border-subtle {
+  border-color: #D4C6B2;
+}
+
+.text-burgundy {
+  color: #5B1D2E;
+}
+
+.bg-burgundy {
+  background-color: #5B1D2E;
+}
+
+.bg-burgundy-hover:hover {
+  background-color: #481624;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E5DBCA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4B49E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5B1D2E;
+}
