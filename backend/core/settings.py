@@ -158,6 +158,11 @@ CLOUDINARY_STORAGE = {
 DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
 CORS_ALLOWED_ORIGINS = [
+    "https://sorella-kenya-six.vercel.app",
+    "https://sorella-kenya.vercel.app",
+    "http://localhost:5173",
     "http://localhost:3000",
-    "http://127.0.0.1:3000",
 ]
+
+# Alternatively, if you want to allow all origins during testing:
+# CORS_ALLOW_ALL_ORIGINS = True
